@@ -1,0 +1,419 @@
+---
+title: "Game Management and Wildlife Use"
+subtitle: "Module 13 — Biology is necessary, but not sufficient"
+author: "NRES 315: Human Dimensions of Fish and Wildlife Management"
+date: "November 16, 2026"
+date-format: "MMMM D, YYYY"
+filters:
+  - ../source-footer.lua
+format:
+  revealjs:
+    theme: simple
+    css: ../styles/slides.scss
+    transition: fade
+    slide-number: true
+    embed-resources: true
+---
+
+## “It just feels unfair”
+
+An angler tells a fisheries biologist that out-of-town anglers are taking crappie by the bucketful.
+
+<br>
+
+The biologist explains that liberal harvest can improve a stunted, overpopulated crappie population.
+
+<br>
+
+The angler replies: **“It is not about science. It just feels unfair.”**
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.2. Read the exchange aloud. Do not resolve it yet; we return to it at the end of class.
+:::
+
+## What is the angler actually objecting to?
+
+Turn to a neighbor.
+
+<br>
+
+The biology is sound. What could still be wrong—from the angler’s point of view?
+
+::: notes
+Time: 2 minutes. Give pairs 60 seconds, then take two or three answers. Listen for fairness, local versus nonlocal users, trust, tradition, and the feeling of not being heard. Write them on the board if possible; we use them again on the positions-and-interests slide.
+:::
+
+## What you should be able to do
+
+- Explain why game management is a social-ecological management regime.
+- Distinguish consumptive, nonconsumptive, and subsistence use.
+- Show how monitoring, access, and social norms shape whether rules work.
+- Explain why conflict is expected—and how managers can respond to it.
+
+::: notes
+Time: 1 minute. Source: Chapter 16 guiding questions. Today is the game side of Module 13. Wednesday covers nongame conservation. Friday's Willow Bend application uses both.
+:::
+
+## “Game” is a management regime
+
+Game species are legally designated as harvestable by state, federal, or Tribal authorities.
+
+<br>
+
+A species can be game in one jurisdiction, protected in another, and culturally significant in a third.
+
+<br>
+
+The boundary is shaped by law, geography, history, ecology, and public meaning—not biology alone.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.3. Stress that the label is an institutional decision. Wednesday's chapter makes the same argument from the nongame side.
+:::
+
+## Management changes a connected system
+
+regulation change → participation and satisfaction → compliance, trust, funding → management capacity
+
+<br>
+
+Ecological shocks run the other way: drought, disease, or habitat loss → calls for new rules or reallocated effort.
+
+<br>
+
+A social-ecological systems lens looks for these feedback loops and unintended consequences.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.3. The turkey bag-limit example in the chapter: changing limits or season dates affects participation, satisfaction, and perceived fairness, which in turn affect compliance, trust, and funding. Ask: where would the crappie angler sit in this loop?
+:::
+
+## Modern game management adds governance
+
+**Public trust thinking:** wildlife is managed for public benefit, now and in the future.
+
+<br>
+
+**Good governance:** decisions should be legitimate and perceived as fair.
+
+<br>
+
+**Plan–do–learn:** decisions are revisited as research and participation reveal new information.
+
+::: notes
+Time: 1 minute. Source: Chapter 16 §16.3; links to Chapter 3 (public trust) and Chapter 6 (adaptive management). Historically game management rested on ecology and harvest regulation; the modern version keeps that foundation and adds these three layers.
+:::
+
+## Three forms of wildlife use
+
+- **Consumptive:** direct removal—hunting, fishing, trapping.
+- **Nonconsumptive:** use without removal—birding, viewing, photography, education.
+- **Subsistence:** harvest tied to food, material use, cultural continuity, and community well-being.
+
+<br>
+
+These are starting points for analysis. One species can be valued for harvest, viewing, tourism, and ceremony at once.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.4. The categories matter because they generate different expectations, legal rules, institutions, and conflicts—and they shape which tools fit: regulation, incentives, outreach, co-management, or collaborative planning.
+:::
+
+## Subsistence needs a different process
+
+Migratory Bird Treaty Act season dates did not fit Alaska Native spring and summer harvest.
+
+<br>
+
+Since 2000, the Alaska Migratory Bird Co-Management Council has brought Native organizations, the state, and USFWS into regulation, enforcement, and harvest assessment.
+
+<br>
+
+Random mail surveys did not fit either: harvest data depended on trust, data management, and how results were shared.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 Box 16.1. Point: a use category changes not only the rules, but who decides and how data can legitimately be collected. Avoid presenting co-management as a consultation add-on.
+:::
+
+## Hunting and fishing carry more than recreation
+
+For many publics they are seasonal rituals, economic lifelines, expressions of identity, and matters of sovereignty or food security.
+
+<br>
+
+South Dakota pheasant season shapes rural towns each October.
+
+<br>
+
+Administrative decisions can therefore ripple through regional economies, traditions, and public trust.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.5. South Dakota Game, Fish and Parks reported hunting expenditures above $681 million in 2022. Keep the example as illustration of stakes, not as an argument that economics should decide.
+:::
+
+## Case: Pennsylvania moves the deer opener
+
+In 2019 the opener moved from the Monday after Thanksgiving to Saturday, to make hunting more accessible to youth and students.
+
+<br>
+
+A 2021 telephone survey of 2,000 licensed resident hunters: **60% supported, 28% opposed.** The Saturday opener stayed.
+
+<br>
+
+Opponents distrusted the survey, ran their own, and asked legislators for a census of all hunters.
+
+::: notes
+Time: 3 minutes. Source: Chapter 16 Box 16.2. Ask: was the survey the problem? Connect to Week 12—a well-designed probability sample can be technically sound and still not be accepted. The chapter's lesson: research may not resolve controversy when participants distrust the process, believe traditions are at risk, or feel unheard. License sales rose, but the agency could not attribute the increase to the change alone.
+:::
+
+## Economic loops tie habitat to agency capacity
+
+habitat or water quality declines → catch or harvest falls → satisfaction and license sales fall → less agency revenue and capacity
+
+<br>
+
+Pheasants in Nebraska and Iowa depend on Conservation Reserve Program grassland; high crop prices can pull land out of CRP.
+
+<br>
+
+Game-focused partners and funding can also support broader habitat conservation.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.5. The chapter closes this section by stating that game and nongame are overlapping regimes in shared landscapes, institutions, and funding systems. Flag that Wednesday will ask what happens to species that are outside this license-revenue loop.
+:::
+
+## Monitoring watches ecology and people
+
+**Biological signals:** waterfowl Parts Collection Survey; creel counts of catch, harvest, size, and condition.
+
+<br>
+
+**Social signals:** angler satisfaction, perceived fairness, regulation awareness, trust, and compliance.
+
+<br>
+
+A biologically sound rule can still fail if it lacks social legitimacy.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.6. Creel surveys are a good example of one instrument that collects both kinds of data. Wisconsin's waterfowl zone redesign combined migration data with hunter surveys and meetings—and still disrupted some hunters' expectations.
+:::
+
+## Case: a careful rule that discouraged use
+
+Kansas piloted floatline (“jug”) fishing in 2009–2011 with strict limits to protect catfish and prevent zebra mussel spread.
+
+<br>
+
+**80%** of floatline anglers took part for only one year; **6%** participated in all three.
+
+<br>
+
+Anglers saw the rules as too restrictive, were unsure what counted as a legal float, and novices had little success.
+
+::: notes
+Time: 3 minutes. Source: Chapter 16 Box 16.3. Ask: was this a biological failure or a human-dimensions failure? By 2022 the rules were liberalized (year-round, 24 hours, 12 reservoirs); managers report more participation, but there was no formal follow-up evaluation—so be careful about claiming the change caused it.
+:::
+
+## Rules can be designed for different users
+
+The Central Flyway two-tier duck experiment in Nebraska and South Dakota let hunters choose:
+
+- **Tier I:** six ducks with species- and sex-specific limits.
+- **Tier II:** three ducks of any species.
+
+<br>
+
+Surveys of each tier are paired with harvest data to test participation and conservation effects together.
+
+::: notes
+Time: 1 minute. Source: Chapter 16 §16.6 and Box 16.4. This is an R3 (recruit, retain, reactivate) design that tries not to take opportunity away from experienced hunters. Note the evaluation design: human-dimensions and harvest data side by side, using existing monitoring programs.
+:::
+
+## Access shapes who can participate
+
+Barriers can be **financial, geographic, cultural, or procedural**.
+
+<br>
+
+Fees, complex regulations, distance from public land, and feeling unwelcome can each keep people out.
+
+<br>
+
+Apprentice licenses (Virginia, 2006; now nearly every state) let newcomers hunt under a mentor before completing full hunter education.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.7. Walk-in access and fishing leases matter where land is mostly private; landowner trust matters as much as per-acre payments. Fair access is tied to the broad support the public trust model depends on.
+:::
+
+## Access work is compliance work
+
+People accept limits more readily when they understand why rules exist and see the process as fair.
+
+<br>
+
+Confusing, arbitrary, or exclusionary rules can reduce compliance—even among people who support conservation.
+
+<br>
+
+Florida surveyed alligator hunters *and* nearby residents before moving to a 24-hour hunt.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.7 and Box 16.5. Florida's question was whether daytime hunting would provoke negative public reaction; the survey found broad hunter support and little expected negative reaction among residents, and the change was approved. Point out who was sampled and why: the publics most directly affected.
+:::
+
+## Norms do work before an officer appears
+
+Anglers and hunters learn handling, safety, fair chase, and etiquette from family, mentors, guides, and peers.
+
+<br>
+
+Steelhead anglers who cared about reputation and believed they could influence others were more willing to sanction poor fish handling.
+
+<br>
+
+Informal norms can support stewardship—or exclude newcomers.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.8; Guckian et al. (2018). Waterfowl blind etiquette on public land is a good example of informal governance. Previews Chapter 19 on compliance.
+:::
+
+## Quick check: law and norm can diverge
+
+Give one example of each:
+
+1. A practice that is **legal** but viewed as unethical by a local community.
+2. A practice that is **illegal** but tolerated by a group that sees the rule as unfair.
+
+<br>
+
+What would a manager need to learn before responding?
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.8. Take one example for each. The manager's question: is the violation intentional or accidental, is peer correction likely, and does the rule need clearer communication, redesign, or enforcement attention?
+:::
+
+## Conflict is expected—not a sign of failure
+
+Wildlife decisions involve values, livelihoods, identities, traditions, and politics.
+
+<br>
+
+Escalation can bring lost trust, noncompliance, lawsuits, ballot initiatives, and staff burnout.
+
+<br>
+
+These outcomes build through feedback loops of mistrust, weak communication, and pressure—rarely from one meeting.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.9. Game managers are conflict practitioners as well as technical specialists. Human-dimensions work helps diagnose whether a conflict is technical, relational, ethical, political, or about distrust of the process.
+:::
+
+## More science may not settle it
+
+People interpret evidence through their values, identities, and groups—**cultural cognition**.
+
+<br>
+
+**Procedural justice:** people accept an unwelcome outcome more readily when the process was fair, transparent, respectful, and inclusive.
+
+<br>
+
+Explain uncertainty, the limits of agency authority, and how input changed the decision.
+
+::: notes
+Time: 3 minutes. Source: Chapter 16 §16.9.1. People can reach different conclusions from the same data without misunderstanding them. Back to Pennsylvania: the survey was sound, but acceptance depended on trust in the process.
+:::
+
+## Overlapping uses and ethical disagreement
+
+A turkey hunter's tom bolts when legal mushroom foragers walk through. No law was broken.
+
+<br>
+
+**Overlapping uses:** zoning, staggered access, quiet areas, signage, negotiated agreements.
+
+<br>
+
+**Ethical conflict:** killing contests or bear baiting can be legal and sustainable yet morally unacceptable to some publics. Legality does not create legitimacy.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §§16.2 and 16.9.2. The goal with overlapping uses is arrangements people view as workable and reasonably fair, not zero disagreement. Ethical conflicts need explained reasoning and credible consideration of competing views.
+:::
+
+## Decisions can leave the agency
+
+Colorado's Proposition 114 (2020) required gray wolf reintroduction by the end of 2023.
+
+<br>
+
+Support was strongly associated with political identity.
+
+<br>
+
+Mobile species also cross Tribal, state, and federal jurisdictions—so conflict can be about **who decides**, not only what.
+
+::: notes
+Time: 1 minute. Source: Chapter 16 §16.9.3; Ditmer et al. (2022). Pacific Northwest elk example: treaty rights, federal land, state seasons, and private damage all at once. Co-management and government-to-government consultation work when treated as continuing relationships.
+:::
+
+## Intensity is not prevalence
+
+Comments, petitions, meetings, and social media show **how strongly** some people care.
+
+<br>
+
+They rarely show **how common** a view is across the affected population.
+
+<br>
+
+“Vocal minority” is not a reason to dismiss people: strong opposition can reveal real implementation or fairness problems.
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.10.2. Connect to Weeks 11–12: representative methods answer prevalence questions; listening sessions answer different questions. Both are needed. The chapter also asks managers to weigh timing—elections, leadership change, recent controversy—without using timing to avoid hard decisions (§16.10.1).
+:::
+
+## Positions are not interests
+
+Return to the crappie angler. The **position**: stop the out-of-town harvest.
+
+<br>
+
+Possible **interests**: fairness to locals, a fishing tradition, distrust of the agency, a feeling of not being heard.
+
+<br>
+
+A factual gap needs communication. An access concern may need a program change. A values conflict may need facilitated deliberation.
+
+::: notes
+Time: 3 minutes. Source: Chapter 16 §16.10.3. Use the list students generated at the start. Ask: which response fits which interest? Close the loop: the biology was right, and the job was not finished.
+:::
+
+## Bring it to Willow Bend
+
+Deer at Willow Bend are the game side of Friday's decision.
+
+<br>
+
+Use today's lens: Who uses the area, and what keeps others out? What would make access rules clear and fair? What monitoring signal—biological *and* social—would change next year's plan?
+
+<br>
+
+The regional harvest index is stable, but site use is poorly known.
+
+::: notes
+Time: 1 minute. Source: Week 13 case brief. Do not preview a preferred alternative. Remind students the case brief carries all facts; the harvest index cannot show site-level trend or the people who cannot reach the area.
+:::
+
+## Wednesday: the other side of the regime
+
+Wednesday covers nongame management and conservation (Chapter 17).
+
+<br>
+
+Bring one question: **What happens to species that are not inside the license-revenue loop?**
+
+<br>
+
+Friday: in-class group application on the Willow Bend case.
+
+::: notes
+Time: 1 minute. Total core time: 50 minutes. Source: Chapter 16 summary; Week 13 schedule. Takeaways: systems thinking, diverse uses, cultural/economic/institutional context, and conflict as part of the job.
+:::

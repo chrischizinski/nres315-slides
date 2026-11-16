@@ -1,0 +1,385 @@
+---
+title: "Nongame Management and Conservation"
+subtitle: "Module 13 — Who speaks for species without a harvest constituency?"
+author: "NRES 315: Human Dimensions of Fish and Wildlife Management"
+date: "November 18, 2026"
+date-format: "MMMM D, YYYY"
+filters:
+  - ../source-footer.lua
+format:
+  revealjs:
+    theme: simple
+    css: ../styles/slides.scss
+    transition: fade
+    slide-number: true
+    embed-resources: true
+---
+
+## A bat few people notice
+
+The little brown myotis was once one of North America's most common bats. White-nose syndrome has made it a major conservation challenge.
+
+<br>
+
+Insect-eating bats suppress mosquitoes and crop pests every night.
+
+<br>
+
+No license, season, or bag limit connects this species to an agency budget.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.2. The chapter traces ripple effects: more insects, more chemical control, higher farming costs, public-health concerns. Ask: who would notice first if this bat disappeared?
+:::
+
+## Retrieval: Monday's feedback loop
+
+On Monday, game management had a loop:
+
+participation → license and excise-tax revenue → agency capacity → harvest opportunity
+
+<br>
+
+With a neighbor: **What is the equivalent loop for the bat?** Who pays, who watches, who complains?
+
+::: notes
+Time: 2 minutes. Source: Chapter 16 §16.5; Chapter 17 §17.2.1. Take two answers. Students should notice the nongame loop runs through donations, volunteers, grants, tourism, and political support—less direct and less stable. That is the thesis of today.
+:::
+
+## What you should be able to do
+
+- Explain why “nongame” is a social and legal category, not a biological one.
+- Compare how game and nongame programs are funded, governed, and monitored.
+- Use intent, value, and worldview lenses without stereotyping publics.
+- Explain how charisma, language, capacity, and bias shape which species get attention.
+
+::: notes
+Time: 1 minute. Source: Chapter 17 guiding questions. Friday's Willow Bend application asks for one Chapter 16 concept and one Chapter 17 concept.
+:::
+
+## Nongame is defined by what it is not
+
+**Nongame:** species not hunted, trapped, or fished for sustenance, sport, or trade—songbirds, raptors, bats, many amphibians and reptiles.
+
+<br>
+
+Species move between categories: mourning doves, sandhill cranes, and gray wolves are game in some places or times and protected in others.
+
+<br>
+
+The category is social, legal, political, and geographic.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.2.1 and §17.3. The term identifies animals by the absence of a recognized harvest tradition. Wolves have moved repeatedly between federal protection and state management, sometimes while population objectives were met—status followed courts and politics, not only biology.
+:::
+
+## Related terms are not interchangeable
+
+```{r}
+#| label: nongame-terms-table
+#| echo: false
+#| output: asis
+
+source("../table-style.R")
+
+data.frame(
+  Term = c("At-risk", "Rare", "Conservation-reliant", "Species of greatest conservation need"),
+  `What it signals` = c(
+    "Listed, declining, sensitive, or naturally rare",
+    "Uncommon from life history or from decline",
+    "Needs continual, species-specific human intervention to survive",
+    "A state wildlife action plan priority"
+  ),
+  check.names = FALSE
+) |>
+  nres315_slide_table(font_size = 22, header_font_size = 23, row_padding = 9)
+```
+
+<br>
+
+Each term can carry different criteria, legal consequences, and funding.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 Table 17.1 and §17.4. Devils Hole pupfish (one cavern in Death Valley) is the chapter's rare-species example: protection is tied to water rights, and supporters and critics read the same species very differently (Box 17.1).
+:::
+
+## Same principles, different institutions
+
+```{r}
+#| label: game-nongame-institutions-table
+#| echo: false
+#| output: asis
+
+source("../table-style.R")
+
+data.frame(
+  ` ` = c("Typical tools", "Main funding", "Feedback signals"),
+  Game = c(
+    "Seasons, bag limits, licenses, population objectives",
+    "License sales and excise taxes",
+    "Harvest estimates, license sales, hunter satisfaction"
+  ),
+  Nongame = c(
+    "Status reviews, prohibitions, habitat work, recovery plans, partnerships",
+    "Grants, appropriations, donations, partners",
+    "Status assessments, petitions, litigation, grant cycles, public concern"
+  ),
+  check.names = FALSE
+) |>
+  nres315_slide_table(font_size = 21, header_font_size = 23, row_padding = 9)
+```
+
+::: notes
+Time: 3 minutes. Source: Chapter 17 §§17.2.1, 17.4, and 17.5. Emphasize: nongame is not managed differently because species are less important, but because they sit in different institutional arrangements. These are tendencies, not rules—and the two regimes share agencies, landscapes, and publics.
+:::
+
+## The loop is weaker and less direct
+
+public appreciation → donations, volunteers, political support, grants → agency capacity
+
+<br>
+
+Each link can fail. Widespread affection for cranes or monarchs does not automatically produce stable agency revenue.
+
+<br>
+
+Programs can become reactive—acting only after severe decline or legal action.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.2.1 and §17.6.1. Compare with Monday's loop. The Recovering America's Wildlife Act is the chapter's example of how general support for biodiversity has not translated into durable funding; debate has turned on funding sources, federal spending, and state authority.
+:::
+
+## Lens 1: extractive or appreciative intent
+
+**Extractive:** removing animals—hunting, fishing, trapping.
+
+<br>
+
+**Appreciative:** experiencing wildlife without removal—birding, viewing, photography.
+
+<br>
+
+Not a rigid divide: hunters also appreciate; viewing can still disturb animals, concentrate visitors, and create user conflict.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.3.1. Appreciative interest has grown, which raises a funding question: many benefits (enjoyment, ecosystem function, existence) are not captured through licenses or fees. Do not sort people permanently into consumptive and nonconsumptive camps.
+:::
+
+## Lens 2: why wildlife matters
+
+- **Instrumental:** benefits to people—pest control, pollination, tourism, knowledge.
+- **Intrinsic:** worth independent of usefulness to people.
+- **Relational:** responsibility, care, identity, kinship, attachment to place.
+
+<br>
+
+Instrumental arguments help justify budgets—but species with few measurable services are left exposed.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.3.2. Relational values matter especially for nongame, because support often comes from experience and attachment rather than harvest. One person often holds all three at once.
+:::
+
+## Relational values change the options
+
+For four endangered Hawaiian honeycreepers, experts assessed strategies including moving birds to new places.
+
+<br>
+
+Native Hawaiian participants, who regard the birds as family, ancestors, and guardians, broadly favored keeping them in the wild, ideally on their home islands.
+
+<br>
+
+Removing birds to captivity outside Hawai‘i raised concerns about breaking those relationships.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 Box 17.2; Paxton et al. (2022). Individual views varied. The point is that relational values shaped which options looked acceptable—alongside legal, economic, and ethical considerations in the USFWS decision framework.
+:::
+
+## Lens 3: worldviews
+
+**Anthropocentric:** conservation judged by human welfare—services, recreation, health.
+
+<br>
+
+**Ecocentric:** integrity and diversity of ecosystems, including species with no obvious benefit.
+
+<br>
+
+Most people mix them. Without a harvest constituency, managers must make the rationale explicit—and that rationale shapes legitimacy.
+
+::: notes
+Time: 1 minute. Source: Chapter 17 §17.3.3. Rationales for nongame work include biodiversity, ecosystem function, legal duty, cultural meaning, ethical obligation, and public trust. The goal is not to change worldviews but to make the reasoning visible.
+:::
+
+## Policy came in waves
+
+**1937 Pittman–Robertson:** excise taxes fund state wildlife work—often limited in practice to game.
+
+<br>
+
+**1973 Endangered Species Act:** federal protection widens which species and publics count.
+
+<br>
+
+**1990s onward:** reintroductions of wolves, bison, grizzlies—and polarized public responses.
+
+::: notes
+Time: 1 minute. Source: Chapter 17 Box 17.3. The point about Pittman–Robertson is not that it was wrong but that many agencies restricted its use to game, reflecting a limited funding public. Black-footed ferret recovery is the chapter's example of human dimensions being treated as critical to success.
+:::
+
+## The Endangered Species Act
+
+Listing rests on the best available science; economic effects are **not** a listing criterion.
+
+<br>
+
+“Take” of listed animals includes harassing and harming, and some significant habitat modification.
+
+<br>
+
+Controversy produced flexible tools: habitat conservation plans, safe harbor agreements, candidate conservation agreements, conservation banking.
+
+::: notes
+Time: 3 minutes. Source: Chapter 17 §17.4.1. Separating listing from economics keeps extinction-risk assessment distinct from debates about costs, which enter later in implementation. Property-rights advocates argued the Act was too costly; conservation groups argued it was too slow. The shift: regulation combined with incentives and partnerships.
+:::
+
+## States, Tribes, and partners share authority
+
+**States:** at least 44 have endangered-species laws; State Wildlife Action Plans set priorities, funded by grants subject to appropriations and match.
+
+<br>
+
+**Tribal Nations:** inherent sovereignty over wildlife; classifications may not follow game/nongame at all.
+
+<br>
+
+**Partners:** NGOs, landowners, and joint ventures add capacity—Ducks Unlimited and Pheasants Forever habitat helps many nongame species.
+
+::: notes
+Time: 3 minutes. Source: Chapter 17 §§17.4.2, 17.4.4, 17.4.5. State and Tribal Wildlife Grants have provided more than $1 billion since 2001. Nimiipuu knowledge, for example, grouped animals as hoofed, pawed, or flying. Collaboration with Tribal Nations means government-to-government relationships, not adding Indigenous knowledge to an unchanged process. Partnerships need clear roles and agreement on how costs and benefits are shared.
+:::
+
+## Charisma and affect steer attention
+
+Cranes, monarchs, bald eagles, and sea turtles draw support: visible, familiar, symbolic.
+
+<br>
+
+Bats, snakes, cave invertebrates, and obscure fishes can evoke fear, disgust, or indifference.
+
+<br>
+
+Attention brings volunteers, donations, media, and political support.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §§17.5.1 and 17.6.3. Emotion can shape attitudes before biological information is weighed. Identification knowledge was associated with perceived beauty of frogs and toads. Historical game/nongame status also tracked race and class hierarchies (Marks 1991).
+:::
+
+## Quick check: who gets attention?
+
+Pick one species you would *not* expect to attract public support.
+
+<br>
+
+1. What emotion or association works against it?
+2. Which value lens could a manager use to build support?
+3. What would count as evidence that the message worked?
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §§17.3.2 and 17.6.3. Give 60 seconds, then take two answers. Push on question 3: awareness is not the same as behavior or support.
+:::
+
+## Labels are never socially neutral
+
+*Varmint* and *pest* helped justify treating predators as expendable.
+
+<br>
+
+In red wolf recovery, *experimental* and *nonessential* shaped how landowners read the program's purpose.
+
+<br>
+
+A designation changes legal authority, funding eligibility, tools, and public meaning—treat it as an intervention.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §§17.6.3 and 17.6.4. Coyotes moved from varmint toward a coexistence frame (§17.5.1). Ask: what does the word “nongame” itself signal?
+:::
+
+## Case: lead with the land, not the species
+
+Texas sought landowner enrollment in a Safe Harbor Agreement for the endangered Houston toad.
+
+<br>
+
+Research found landowners' relational values—identity, stewardship, heritage—conflicted with how endangered species programs were presented.
+
+<br>
+
+Workshops shifted to caring for Texas ecosystems; the toad appeared in only a small part of the day.
+
+::: notes
+Time: 3 minutes. Source: Chapter 17 Box 17.6. Values-aligned framing improved beliefs about the importance of Houston toad conservation, and enrollment rose during the project (the chapter credits the research in part, not as sole cause). The bigger lesson: sustained human-dimensions research changed agency practice.
+:::
+
+## Bias can be built into routine decisions
+
+Agencies were built for regulated harvest, with organized constituencies and established monitoring.
+
+<br>
+
+little visibility → few resources → little data and engagement → harder to justify investment
+
+<br>
+
+The problem is not that game management exists, but treating it as the default model for all species.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.6.2. Feldpausch-Parker et al. (2017) argued that some uses of the North American Model under-recognize nonconsumptive publics. Ask: whose values, knowledge, and species sit outside routine decisions?
+:::
+
+## Monitor people alongside species
+
+Nongame actions often function as experiments under uncertainty.
+
+<br>
+
+Track species status *and* landowner cooperation, volunteer participation, partner capacity, and trust.
+
+<br>
+
+Desert avicaching: 72 volunteers submitted 409 eBird checklists and found four undocumented LeConte's thrasher sites.
+
+::: notes
+Time: 2 minutes. Source: Chapter 17 §17.6.4 and Box 17.4. Participatory science can expand monitoring capacity and relationships at once. Absences in expected areas also changed where resources went.
+:::
+
+## Willow Bend: the nongame side
+
+Grassland birds were detected in two spring surveys **not designed to estimate trend**.
+
+<br>
+
+In groups of three (8 minutes):
+
+1. Which publics speak for the birds in the case record—and who is missing?
+2. Which value lens does each alternative (A, B, C) lean on?
+3. What one piece of evidence would change your ranking, and what would it *not* show?
+
+::: notes
+Time: 8 minutes. Source: Week 13 case brief. This segment replaces the earlier Wednesday workshop. Ungraded practice: do not let groups draft Friday's response. Take two reports. Watch for claims that two surveys establish a trend or that deer management caused a bird change—the case rules both out. Do not signal a preferred alternative.
+:::
+
+## Prepare for Friday
+
+Bring the case brief. Friday asks for **one Chapter 16 concept and one Chapter 17 concept**, each tied to a case fact.
+
+<br>
+
+Keep categories separate from worth: game and nongame describe management regimes, not which species matter.
+
+<br>
+
+The response is written in class with your assigned group.
+
+::: notes
+Time: 1 minute. Total core time: 50 minutes. Source: Chapter 17 summary; Week 13 application. Remind students of the in-class writing rule and that no generative AI is permitted for the submitted response.
+:::

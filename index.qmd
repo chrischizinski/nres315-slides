@@ -105,29 +105,32 @@ Canvas remains the course home for assignments, deadlines, grades, announcements
 
 ## Module 13 — Game and nongame priorities
 
-- [Lecture 21 — Game and nongame: one landscape, shared decisions](slides/22-game-and-nongame.qmd)
-  <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
-  <small>[Lecture 21 handout (PDF)](handouts/22-game-and-nongame.pdf)</small>
+- [Lecture 21 — Game management and wildlife use](slides/22-game-management.qmd)
+  <small class="deck-updated">Published: November 16, 2026 at 10:00 AM CST</small>
+  <small>[Lecture 21 handout (PDF)](handouts/22-game-management.pdf)</small>
+- [Lecture 22 — Nongame management and conservation](slides/23-nongame-conservation.qmd)
+  <small class="deck-updated">Published: November 16, 2026 at 10:00 AM CST</small>
+  <small>[Lecture 22 handout (PDF)](handouts/23-nongame-conservation.pdf)</small>
 
 ## Module 14 — Human–wildlife conflict and coexistence
 
-- [Lecture 22 — Human–wildlife interactions: conflict and coexistence](slides/23-conflict-and-coexistence.qmd)
+- [Lecture 23 — Human–wildlife interactions: conflict and coexistence](slides/24-conflict-and-coexistence.qmd)
   <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
-  <small>[Lecture 22 handout (PDF)](handouts/23-conflict-and-coexistence.pdf)</small>
+  <small>[Lecture 23 handout (PDF)](handouts/24-conflict-and-coexistence.pdf)</small>
 
 ## Module 15 — Diagnosing and designing for coexistence
 
-- [Lecture 23 — Diagnosing human–wildlife interactions](slides/24-interaction-levels.qmd)
+- [Lecture 24 — Diagnosing human–wildlife interactions](slides/25-interaction-levels.qmd)
   <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
-  <small>[Lecture 23 handout (PDF)](handouts/24-interaction-levels.pdf)</small>
-- [Lecture 24 — Designing responses for coexistence](slides/25-coexistence-responses.qmd)
+  <small>[Lecture 24 handout (PDF)](handouts/25-interaction-levels.pdf)</small>
+- [Lecture 25 — Designing responses for coexistence](slides/26-coexistence-responses.qmd)
   <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
-  <small>[Lecture 24 handout (PDF)](handouts/25-coexistence-responses.pdf)</small>
+  <small>[Lecture 25 handout (PDF)](handouts/26-coexistence-responses.pdf)</small>
 
 ## Module 16 — Compliance and integrated practice
 
-- [Lecture 25 — Wildlife crime, compliance, and enforcement](slides/26-compliance-and-enforcement.qmd)
+- [Lecture 26 — Wildlife crime, compliance, and enforcement](slides/27-compliance-and-enforcement.qmd)
   <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
-  <small>[Lecture 25 handout (PDF)](handouts/26-compliance-and-enforcement.pdf)</small>
+  <small>[Lecture 26 handout (PDF)](handouts/27-compliance-and-enforcement.pdf)</small>
 
 New lectures appear here only after they are ready for students.
