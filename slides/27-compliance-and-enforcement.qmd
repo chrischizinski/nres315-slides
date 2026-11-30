@@ -1,8 +1,8 @@
 ---
 title: "Wildlife Crime, Compliance, and Enforcement"
-subtitle: "Module 16 — Why rules are followed, ignored, or contested"
+subtitle: "Final week — Why rules are followed, ignored, or contested"
 author: "NRES 315: Human Dimensions of Fish and Wildlife Management"
-date: "December 7, 2026"
+date: "December 2, 2026"
 date-format: "MMMM D, YYYY"
 filters:
   - ../source-footer.lua
@@ -74,22 +74,6 @@ The label describes an act; it does not by itself explain motivation.
 Time: 1 minute. Source: Chapter 19 §19.3. Avoid assuming that every violation involves the same intent, harm, or social context. Applicable legal definitions depend on the relevant law and jurisdiction.
 :::
 
-## Consequences can extend beyond one event
-
-Wildlife crime can affect species, ecosystems, management programs, and public trust.
-
-<br>
-
-Perceived unfairness in rule creation can also weaken legitimacy and compliance.
-
-<br>
-
-Understand both the ecological stakes and the human conditions.
-
-::: notes
-Time: 2 minutes. Source: Chapter 19 §§19.3, 19.6.1. Keep the distinction between documented impact and possible broader consequence clear.
-:::
-
 ## Criminology helps ask “why” more carefully
 
 Criminology studies the causes of crime.
@@ -120,62 +104,6 @@ Do not infer a motive from the violation alone.
 
 ::: notes
 Time: 2 minutes. Source: Chapter 19 §§19.4.2–19.4.3. The chapter notes that violators come from diverse backgrounds. Avoid profiling groups as inherently likely to break rules.
-:::
-
-## Differential association: behavior is learned socially
-
-People can learn techniques and justifications for rule-breaking through interaction.
-
-<br>
-
-The relevant question is which relationships and norms support the behavior.
-
-::: notes
-Time: 2 minutes. Source: Chapter 19 §19.5.1. This theory directs attention to social learning, not to a fixed criminal identity. Ask what evidence could show a norm without stereotyping a community.
-:::
-
-## Neutralization: people justify a violation
-
-People may acknowledge a rule but tell themselves why breaking it is acceptable.
-
-<br>
-
-Understanding a justification can help identify communication or legitimacy concerns.
-
-<br>
-
-It does not excuse or erase the violation.
-
-::: notes
-Time: 2 minutes. Source: Chapter 19 §19.5.2. Give a neutral example from the chapter’s theory, but do not suggest that all people who violate rules use the same rationale.
-:::
-
-## Routine activities: opportunity matters
-
-A violation becomes more possible when a motivated person, a suitable target, and limited guardianship converge.
-
-<br>
-
-Managers may reduce opportunity even when they cannot change motivation.
-
-::: notes
-Time: 2 minutes. Source: Chapter 19 §19.5.3. Use the chapter’s three elements. Emphasize prevention: visibility, reporting, or patrol patterns can alter opportunity.
-:::
-
-## Conflict theory: rules can be contested
-
-People may view a rule as unfair, exclusionary, or disconnected from local histories and livelihoods.
-
-<br>
-
-That perception can weaken legitimacy and voluntary compliance.
-
-<br>
-
-This explains a condition; it does not justify every violation.
-
-::: notes
-Time: 2 minutes. Source: Chapter 19 §19.5.4. Connect to earlier governance and justice content. Preserve the distinction between explaining contested legitimacy and excusing harm.
 :::
 
 ## Four lenses, four questions
@@ -313,7 +241,7 @@ Two drivers did not see the sign; one misunderstood the hours; one cited the onl
 The record does not establish that all entries were intentional.
 
 ::: notes
-Time: 2 minutes. Source: Week 16 case draft in course design. These are fictional case facts. Ask students to separate the 11 logged entries from the four driver explanations.
+Time: 2 minutes. Source: final Willow Bend case. These are fictional case facts. Ask students to separate the 11 logged entries from the four driver explanations.
 :::
 
 ## Diagnose before increasing enforcement
@@ -345,7 +273,7 @@ Choose a feasible combination; include an access review and a measure.
 Do not treat enforcement as a substitute for checking whether the route works.
 
 ::: notes
-Time: 2 minutes. Source: Week 16 case draft in course design. The complete case packet supplies hours for each component. Ask groups to identify one immediate response and a review condition.
+Time: 2 minutes. Source: final Willow Bend case. The complete case packet supplies hours for each component. Ask groups to identify one immediate response and a review condition.
 :::
 
 ## “All for one, one for all” connects the course
@@ -380,7 +308,7 @@ When the fit is unclear, name the gap and seek appropriate expertise.
 Time: 2 minutes. Source: Chapter 20 §20.3. The chapter notes that research questions and managers’ implementation questions may differ. Avoid inventing a formal competency rubric; emphasize translation and collaboration.
 :::
 
-## Wednesday: make a whole-course recommendation
+## Friday: make a whole-course recommendation
 
 Use the closure case to recommend a six-week response.
 
@@ -393,5 +321,22 @@ Connect a compliance explanation to governance, justice, behavior, ethics, resea
 Bound the claim and state what would change your recommendation.
 
 ::: notes
-Time: 2 minutes. Source: Chapter 20 synthesis; Week 16 application design. Remind students that Wednesday’s work is the final graded group application, not a cumulative exam. The response is developed and written in class with the assigned group.
+Time: 2 minutes. Source: Chapter 20 synthesis; final application design. Remind students that Friday's work is the final graded group application, not a cumulative exam. The response is developed and written in class with the assigned group.
+:::
+
+
+## Wednesday application kickoff: diagnose the lane decision
+
+**In your assigned group (10 minutes):** Read the final case and choose one plausible explanation for an entry.
+
+<br>
+
+Which case fact supports it? What remains unknown? Which response component would you investigate first?
+
+<br>
+
+Keep brief notes. On Friday, use them to build the full recommendation across compliance, habitat, access, and safety.
+
+::: notes
+Time: 10 minutes. Source: Final Willow Bend case and Friday application. Use the assigned Week 15 groups and roles. This begins the application in class, but no graded response is submitted Wednesday. Have each group name one fact, one uncertainty, and a provisional action. Friday's response must be developed and written together in class.
 :::

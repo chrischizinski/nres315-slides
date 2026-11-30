@@ -130,7 +130,7 @@ Canvas remains the course home for assignments, deadlines, grades, announcements
 ## Module 16 — Compliance and integrated practice
 
 - [Lecture 26 — Wildlife crime, compliance, and enforcement](slides/27-compliance-and-enforcement.qmd)
-  <small class="deck-updated">Published: November 8, 2026 at 8:35 PM CST</small>
+  <small class="deck-updated">Published: November 30, 2026 at 9:21 AM CST</small>
   <small>[Lecture 26 handout (PDF)](handouts/27-compliance-and-enforcement.pdf)</small>
 
 New lectures appear here only after they are ready for students.
